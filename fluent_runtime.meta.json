@@ -1,0 +1,361 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "فلوينت_رونتيم_أنواع_تاريخ_فورمات_خيارات",
+   "path": "fluent.runtime.types.DateFormatOptions"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_رقم_فورمات_خيارات",
+   "path": "fluent.runtime.types.NumberFormatOptions"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_فلوينت_تاريخ",
+   "path": "fluent.runtime.types.FluentDate"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_فلوينت_تاريخ_2",
+   "path": "fluent.runtime.types.fluent_date"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_فلوينت_تاريخ_فروم_تاريخ",
+   "path": "fluent.runtime.types.FluentDate.from_date"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_فلوينت_تاريخ_نوع",
+   "path": "fluent.runtime.types.FluentDateType"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_فلوينت_تاريخ_نوع_فورمات",
+   "path": "fluent.runtime.types.FluentDateType.format"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_فلوينت_تاريخ_وقت",
+   "path": "fluent.runtime.types.FluentDateTime"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_فلوينت_تاريخ_وقت_فروم_تاريخ_وقت",
+   "path": "fluent.runtime.types.FluentDateTime.from_date_time"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_فلوينت_ديسيمال",
+   "path": "fluent.runtime.types.FluentDecimal"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_فلوينت_رقم",
+   "path": "fluent.runtime.types.FluentNumber"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_فلوينت_رقم_2",
+   "path": "fluent.runtime.types.fluent_number"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_فلوينت_رقم_فورمات",
+   "path": "fluent.runtime.types.FluentNumber.format"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_فلوينت_صحيح",
+   "path": "fluent.runtime.types.FluentInt"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_فلوينت_عشري",
+   "path": "fluent.runtime.types.FluentFloat"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_فلوينت_لاشيء",
+   "path": "fluent.runtime.types.FluentNone"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_فلوينت_لاشيء_فورمات",
+   "path": "fluent.runtime.types.FluentNone.format"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_فلوينت_نوع",
+   "path": "fluent.runtime.types.FluentType"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_فلوينت_نوع_فورمات",
+   "path": "fluent.runtime.types.FluentType.format"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_كلون_باتيرن",
+   "path": "fluent.runtime.types.clone_pattern"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_ميرج_خيارات",
+   "path": "fluent.runtime.types.merge_options"
+  },
+  {
+   "name": "فلوينت_رونتيم_بريبار_كومبيلير",
+   "path": "fluent.runtime.prepare.Compiler"
+  },
+  {
+   "name": "فلوينت_رونتيم_بريبار_كومبيلير_كومبيل",
+   "path": "fluent.runtime.prepare.Compiler.compile"
+  },
+  {
+   "name": "فلوينت_رونتيم_بريبار_كومبيلير_كومبيل_باتيرن",
+   "path": "fluent.runtime.prepare.Compiler.compile_Pattern"
+  },
+  {
+   "name": "فلوينت_رونتيم_بريبار_كومبيلير_كومبيل_بلاسيبل",
+   "path": "fluent.runtime.prepare.Compiler.compile_Placeable"
+  },
+  {
+   "name": "فلوينت_رونتيم_بريبار_كومبيلير_كومبيل_جينيريك",
+   "path": "fluent.runtime.prepare.Compiler.compile_generic"
+  },
+  {
+   "name": "فلوينت_رونتيم_بوندل_فلوينت_بوندل",
+   "path": "fluent.runtime.bundle.FluentBundle"
+  },
+  {
+   "name": "فلوينت_رونتيم_بوندل_فلوينت_بوندل_أضف_ريساورك",
+   "path": "fluent.runtime.bundle.FluentBundle.add_resource"
+  },
+  {
+   "name": "فلوينت_رونتيم_بوندل_فلوينت_بوندل_جلب_ميساج",
+   "path": "fluent.runtime.bundle.FluentBundle.get_message"
+  },
+  {
+   "name": "فلوينت_رونتيم_بوندل_فلوينت_بوندل_فورمات_باتيرن",
+   "path": "fluent.runtime.bundle.FluentBundle.format_pattern"
+  },
+  {
+   "name": "فلوينت_رونتيم_بوندل_فلوينت_بوندل_يملك_ميساج",
+   "path": "fluent.runtime.bundle.FluentBundle.has_message"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_أبداً_يسولاتينج_بلاسيبل",
+   "path": "fluent.runtime.resolver.NeverIsolatingPlaceable"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_أساس_ريسولفير",
+   "path": "fluent.runtime.resolver.BaseResolver"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_اتريبوت",
+   "path": "fluent.runtime.resolver.Attribute"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_استدعاء_ارجومينتس",
+   "path": "fluent.runtime.resolver.CallArguments"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_باتيرن",
+   "path": "fluent.runtime.resolver.Pattern"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_بلاسيبل",
+   "path": "fluent.runtime.resolver.Placeable"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_تيرم",
+   "path": "fluent.runtime.resolver.Term"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_تيرم_ريفيرينك",
+   "path": "fluent.runtime.resolver.TermReference"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_رقم_ليتيرال",
+   "path": "fluent.runtime.resolver.NumberLiteral"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_ريسولف",
+   "path": "fluent.runtime.resolver.resolve"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_ريسولف_ينتري_ريفيرينك",
+   "path": "fluent.runtime.resolver.resolveEntryReference"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_ريسولفير_ينفيرونمينت",
+   "path": "fluent.runtime.resolver.ResolverEnvironment"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_ريسولفير_ينفيرونمينت_موديفيد",
+   "path": "fluent.runtime.resolver.ResolverEnvironment.modified"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_ريسولفير_ينفيرونمينت_موديفيد_فور_تيرم_ريفيرينك",
+   "path": "fluent.runtime.resolver.ResolverEnvironment.modified_for_term_reference"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_سيليكت_يكسبريسيون",
+   "path": "fluent.runtime.resolver.SelectExpression"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_طابق",
+   "path": "fluent.runtime.resolver.match"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_فاريابل_ريفيرينك",
+   "path": "fluent.runtime.resolver.VariableReference"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_فاريانت",
+   "path": "fluent.runtime.resolver.Variant"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_فونكتيون_ريفيرينك",
+   "path": "fluent.runtime.resolver.FunctionReference"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_كورينت_ينفيرونمينت",
+   "path": "fluent.runtime.resolver.CurrentEnvironment"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_ليتيرال",
+   "path": "fluent.runtime.resolver.Literal"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_ميساج",
+   "path": "fluent.runtime.resolver.Message"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_ميساج_ريفيرينك",
+   "path": "fluent.runtime.resolver.MessageReference"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_ناميد_ارجومينت",
+   "path": "fluent.runtime.resolver.NamedArgument"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_نص_ليتيرال",
+   "path": "fluent.runtime.resolver.StringLiteral"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_نص_يليمينت",
+   "path": "fluent.runtime.resolver.TextElement"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_هل_رقم",
+   "path": "fluent.runtime.resolver.is_number"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_يدينتيفير",
+   "path": "fluent.runtime.resolver.Identifier"
+  },
+  {
+   "name": "فلوينت_رونتيم_فالباك_فلوينت_ريساورك_لودير",
+   "path": "fluent.runtime.fallback.FluentResourceLoader"
+  },
+  {
+   "name": "فلوينت_رونتيم_فالباك_فلوينت_ريساورك_لودير_ريساورسيس",
+   "path": "fluent.runtime.fallback.FluentResourceLoader.resources"
+  },
+  {
+   "name": "فلوينت_رونتيم_فالباك_فلوينت_ريساورك_لودير_لوكاليز_مسار",
+   "path": "fluent.runtime.fallback.FluentResourceLoader.localize_path"
+  },
+  {
+   "name": "فلوينت_رونتيم_فالباك_فلوينت_لوكاليزاتيون",
+   "path": "fluent.runtime.fallback.FluentLocalization"
+  },
+  {
+   "name": "فلوينت_رونتيم_فالباك_فلوينت_لوكاليزاتيون_فورمات_قيمة",
+   "path": "fluent.runtime.fallback.FluentLocalization.format_value"
+  },
+  {
+   "name": "فلوينت_رونتيم_فالباك_مجرد_ريساورك_لودير",
+   "path": "fluent.runtime.fallback.AbstractResourceLoader"
+  },
+  {
+   "name": "فلوينت_رونتيم_فالباك_مجرد_ريساورك_لودير_ريساورسيس",
+   "path": "fluent.runtime.fallback.AbstractResourceLoader.resources"
+  },
+  {
+   "name": "فلوينت_رونتيم_فلوينت_ريساورك",
+   "path": "fluent.runtime.FluentResource"
+  },
+  {
+   "name": "فلوينت_رونتيم_وتيلس_ريفيرينك_إلى_يد",
+   "path": "fluent.runtime.utils.reference_to_id"
+  },
+  {
+   "name": "فلوينت_رونتيم_وتيلس_ناتيف_إلى_فلوينت",
+   "path": "fluent.runtime.utils.native_to_fluent"
+  },
+  {
+   "name": "فلوينت_رونتيم_وتيلس_ونكنون_ريفيرينك_خطأ_وبج",
+   "path": "fluent.runtime.utils.unknown_reference_error_obj"
+  },
+  {
+   "name": "فلوينت_رونتيم_يرورس_فلوينت_ريفيرينك_خطأ",
+   "path": "fluent.runtime.errors.FluentReferenceError"
+  },
+  {
+   "name": "فلوينت_رونتيم_يرورس_فلوينت_سيكليك_ريفيرينك_خطأ",
+   "path": "fluent.runtime.errors.FluentCyclicReferenceError"
+  },
+  {
+   "name": "فلوينت_رونتيم_يرورس_فلوينت_فورمات_خطأ",
+   "path": "fluent.runtime.errors.FluentFormatError"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_فورمات_STYLE_بيرسينت",
+   "path": "fluent.runtime.types.FORMAT_STYLE_PERCENT"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_فورمات_STYLE_ديسيمال",
+   "path": "fluent.runtime.types.FORMAT_STYLE_DECIMAL"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_فورمات_STYLE_كورينسي",
+   "path": "fluent.runtime.types.FORMAT_STYLE_CURRENCY"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_كورينسي_ديسبلي_CODE",
+   "path": "fluent.runtime.types.CURRENCY_DISPLAY_CODE"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_كورينسي_ديسبلي_NAME",
+   "path": "fluent.runtime.types.CURRENCY_DISPLAY_NAME"
+  },
+  {
+   "name": "فلوينت_رونتيم_أنواع_كورينسي_ديسبلي_سيمبول",
+   "path": "fluent.runtime.types.CURRENCY_DISPLAY_SYMBOL"
+  },
+  {
+   "name": "فلوينت_رونتيم_بوندل_TYPE_تشيكينج",
+   "path": "fluent.runtime.bundle.TYPE_CHECKING"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_MAX_PART_طول",
+   "path": "fluent.runtime.resolver.MAX_PART_LENGTH"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_TYPE_تشيكينج",
+   "path": "fluent.runtime.resolver.TYPE_CHECKING"
+  },
+  {
+   "name": "فلوينت_رونتيم_ريسولفير_باتيرن_MAX_PARTS",
+   "path": "fluent.runtime.resolver.Pattern.MAX_PARTS"
+  },
+  {
+   "name": "فلوينت_رونتيم_فالباك_TYPE_تشيكينج",
+   "path": "fluent.runtime.fallback.TYPE_CHECKING"
+  },
+  {
+   "name": "فلوينت_رونتيم_وتيلس_TERM_SIGIL",
+   "path": "fluent.runtime.utils.TERM_SIGIL"
+  },
+  {
+   "name": "فلوينت_رونتيم_وتيلس_اتريبوت_سيباراتور",
+   "path": "fluent.runtime.utils.ATTRIBUTE_SEPARATOR"
+  }
+ ],
+ "words_after": 136,
+ "funcs": 133,
+ "consts": 3,
+ "import_modules": [
+  "fluent",
+  "fluent.syntax",
+  "fluent.syntax.ast",
+  "fluent.syntax.errors",
+  "fluent.syntax.parser",
+  "fluent.syntax.serializer",
+  "fluent.syntax.stream",
+  "fluent.syntax.visitor"
+ ]
+}
