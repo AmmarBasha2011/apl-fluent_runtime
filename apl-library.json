@@ -1,20 +1,20 @@
 {
-  "name": "fluent_runtime",
-  "package": "fluent.runtime",
-  "version": "1.0.0",
-  "title": "مكتبة fluent_runtime — مكتبة fluent للغة APL للغة APL",
-  "description": "مكتبة fluent للغة APL. كلمات عربية للغة APL تلف حزمة fluent.",
-  "entry": "fluent_runtime_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fluent.runtime"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fluent_runtime"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fluent_runtime"
+ "name": "fluent_runtime",
+ "package": "fluent.runtime",
+ "version": "1.0.0",
+ "title": "مكتبة fluent_runtime للغة APL",
+ "description": "مكتبة fluent للغة APL. كلمات عربية للغة APL تلف حزمة fluent.",
+ "entry": "fluent_runtime_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fluent.runtime"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fluent_runtime"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fluent_runtime"
 }
